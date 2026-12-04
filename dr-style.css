@@ -15,38 +15,45 @@
 
 /* ---------------------------------------------------------------------
    1) FONTS  (DEV-1254 – DSGVO)
-   Die DIREKTE Google-Fonts-Einbindung (@import googleapis) ist
-   datenschutzrechtlich kritisch und abmahngefaehrdet (Hinweis EMO/Fabian
-   Siebler, 17.11.) – sie wurde daher ENTFERNT. Es geht kein Request mehr
-   an Google. Bis die finale Schrift mit Reza geklaert ist (gleiche Schrift
-   Archivo Black / Open Sans ODER eine Alternative), greift der Fallback-
-   Stack aus --dr-font-head / --dr-font-body (Arial Black / system-ui).
-
-   DSGVO-konformes Self-Hosting (sobald mit Reza geklaert): die woff2-
-   Dateien FIRST-PARTY auf content.eventmanager-online.com hochladen und
-   das folgende @font-face-Scaffold aktivieren (URLs eintragen):
-
-@font-face {
-    font-family: 'Archivo Black';
-    font-style: normal; font-weight: 400; font-display: swap;
-    src: url('https://content.eventmanager-online.com/PFAD/archivo-black.woff2') format('woff2');
-}
-@font-face {
-    font-family: 'Open Sans';
-    font-style: normal; font-weight: 400; font-display: swap;
-    src: url('https://content.eventmanager-online.com/PFAD/open-sans-400.woff2') format('woff2');
-}
-@font-face {
-    font-family: 'Open Sans';
-    font-style: normal; font-weight: 600; font-display: swap;
-    src: url('https://content.eventmanager-online.com/PFAD/open-sans-600.woff2') format('woff2');
-}
-@font-face {
-    font-family: 'Open Sans';
-    font-style: normal; font-weight: 700; font-display: swap;
-    src: url('https://content.eventmanager-online.com/PFAD/open-sans-700.woff2') format('woff2');
-}
+   Archivo Black (Headlines, uppercase) + Open Sans (Fliesstext).
+   Lokal aus EMO statt Google Fonts (Datenschutz: kein Abruf bei Google,
+   keine IP-Uebermittlung). Dieselben Dateien wie im D&R-Anmeldeformular
+   (customer/donner-reuschel/Formular/style.css), aus app/webroot/css/fonts/.
+   Pfade wurzelrelativ ohne Domain: Sie gehen auf jeder Domain auf, ueber
+   die EMO die Datei ausliefert, und auch, wenn das CSS als Text in den
+   Brand Settings eingefuegt wird.
+   Genutzt werden nur 400 und 700; 600 faellt im Browser auf 700.
    --------------------------------------------------------------------- */
+
+/* archivo-black-regular - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Archivo Black';
+    font-style: normal;
+    font-weight: 400;
+    src: url('/css/fonts/archivo-black/archivo-black-v21-latin-regular.woff2') format('woff2'),
+         url('/css/fonts/archivo-black/archivo-black-v21-latin-regular.ttf') format('truetype');
+}
+
+/* open-sans-regular - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 400;
+    src: url('/css/fonts/open-sans-v40/open-sans-v40-latin-regular.woff2') format('woff2'),
+         url('/css/fonts/open-sans-v40/open-sans-v40-latin-regular.ttf') format('truetype');
+}
+
+/* open-sans-700 - latin */
+@font-face {
+    font-display: swap;
+    font-family: 'Open Sans';
+    font-style: normal;
+    font-weight: 700;
+    src: url('/css/fonts/open-sans-v40/open-sans-v40-latin-700.woff2') format('woff2'),
+         url('/css/fonts/open-sans-v40/open-sans-v40-latin-700.ttf') format('truetype');
+}
 
 /* ---------------------------------------------------------------------
    2) VARIABLEN (Design-Tokens aus Figma)
