@@ -136,14 +136,14 @@ footer.footer-modern .modern-container {
     margin-bottom: 2rem;
 }
 
-/* Buttons: eckig, Navy, weiss, Archivo Black (normale Schreibweise).
-   Einheitliches Padding 1rem 2rem fuer ALLE Buttons (DEV-1131). Deckt
-   Anmeldung, Route-Button und den Veranstalter-Profil-Button ab. */
+/* Buttons: eckig, Navy, weiss, Archivo Black. Einheitliches Padding 1rem 2rem
+   fuer ALLE Buttons (DEV-1131). Deckt Anmeldung, Route-Button und den
+   Veranstalter-Profil-Button ab. Gross-/Kleinschreibung wird je Button
+   gesetzt (Anmelde-Button + Profil GROSS, Route-Button normal). */
 #main-content .btn-book,
 #main-content .map-link,
 #main-content #section-organizer .organizer-body .info-row:last-child a {
     font-family: var(--dr-font-head);
-    text-transform: none;
     font-weight: 400;
     letter-spacing: .02em;
     border-radius: 0;
@@ -346,10 +346,12 @@ footer.footer-modern .modern-container {
     display: none;
 }
 
-/* Button mittig, Inhaltsbreite statt 100% (Padding via Basics-Button-Regel) */
+/* Button mittig, Inhaltsbreite statt 100% (Padding via Basics-Button-Regel).
+   Anmelde-Button GROSSBUCHSTABEN (Design-Entscheidung 2026-12-04). */
 #tickets-section .btn-book {
     width: auto;
     display: inline-block;
+    text-transform: uppercase;
 }
 
 /* ---------------------------------------------------------------------
@@ -528,6 +530,7 @@ footer.footer-modern .modern-container {
 }
 #section-location .location-address {
     font-size: 1.05rem;
+    text-transform: uppercase;      /* Design-Entscheidung 2026-12-04 */
 }
 #section-location .location-address strong {
     color: var(--dr-navy);
@@ -541,7 +544,7 @@ footer.footer-modern .modern-container {
     background: var(--dr-navy);
     color: #fff;
     font-family: var(--dr-font-head);
-    text-transform: none;
+    text-transform: uppercase;      /* Design-Entscheidung 2026-12-04 */
     font-size: 1rem;
     letter-spacing: .02em;
 }
@@ -646,6 +649,11 @@ footer.footer-modern .modern-container {
     font-weight: 400;
     text-decoration: none;
 }
+/* Links in den Info-Zeilen (Webseite + Profil) GROSS (Design-Entscheidung
+   2026-12-04). Nur die Links, nicht die Span-Werte (z.B. Standort). */
+#section-organizer .organizer-body .info-row a {
+    text-transform: uppercase;
+}
 
 /* Fuehrende Zeilen ausblenden: Organisation (immer, = doppelt zum Header) und
    – falls vorhanden – Ansprechpartner. Von HINTEN gezaehlt sind Standort /
@@ -669,7 +677,6 @@ footer.footer-modern .modern-container {
     color: #fff !important;
     font-family: var(--dr-font-head);
     font-weight: 400;
-    text-transform: none;
     font-size: 1rem;
     letter-spacing: .02em;
 }
