@@ -15,7 +15,7 @@
 
 /* ---------------------------------------------------------------------
    1) FONTS  (DEV-1254 – DSGVO)
-   Archivo Black (Headlines, uppercase) + Open Sans (Fliesstext).
+   Archivo Black (Headlines) + Open Sans (Fliesstext).
    Lokal aus EMO statt Google Fonts (Datenschutz: kein Abruf bei Google,
    keine IP-Uebermittlung). Dieselben Dateien wie im D&R-Anmeldeformular
    (customer/donner-reuschel/Formular/style.css), aus app/webroot/css/fonts/.
@@ -103,8 +103,8 @@ footer.footer-modern .modern-container {
     max-width: var(--dr-container);
 }
 
-/* Headlines: Archivo Black, uppercase, Navy. Die Inline-Icons in den
-   Ueberschriften sind bereits per index.html-Style ausgeblendet. */
+/* Headlines: Archivo Black, normale Schreibweise, Navy. Die Inline-Icons in
+   den Ueberschriften sind bereits per index.html-Style ausgeblendet. */
 #main-content .section-title,
 #main-content #section-about .col-lg-8 h2,
 #main-content .brand-box h3,
@@ -112,7 +112,7 @@ footer.footer-modern .modern-container {
 #main-content #section-location .card > h2 {
     font-family: var(--dr-font-head);
     font-weight: 400;              /* Archivo Black ist bereits fett     */
-    text-transform: uppercase;
+    text-transform: none;
     color: var(--dr-navy);
     letter-spacing: .01em;
     line-height: 1.15;
@@ -124,14 +124,14 @@ footer.footer-modern .modern-container {
     margin-bottom: 2rem;
 }
 
-/* Buttons: eckig, Navy, weiss, uppercase Archivo Black.
+/* Buttons: eckig, Navy, weiss, Archivo Black (normale Schreibweise).
    Einheitliches Padding 1rem 2rem fuer ALLE Buttons (DEV-1131). Deckt
    Anmeldung, Route-Button und den Veranstalter-Profil-Button ab. */
 #main-content .btn-book,
 #main-content .map-link,
 #main-content #section-organizer .organizer-body .info-row:last-child a {
     font-family: var(--dr-font-head);
-    text-transform: uppercase;
+    text-transform: none;
     font-weight: 400;
     letter-spacing: .02em;
     border-radius: 0;
@@ -418,7 +418,7 @@ footer.footer-modern .modern-container {
     margin: 0;
     border-radius: 0;
     font-family: var(--dr-font-head);
-    text-transform: uppercase;
+    text-transform: none;
     font-size: 1rem;           /* DEV-1131: einheitlich 1rem wie Fliesstext */
     letter-spacing: .02em;
     line-height: 1.25rem;
@@ -529,7 +529,7 @@ footer.footer-modern .modern-container {
     background: var(--dr-navy);
     color: #fff;
     font-family: var(--dr-font-head);
-    text-transform: uppercase;
+    text-transform: none;
     font-size: 1rem;
     letter-spacing: .02em;
 }
@@ -657,7 +657,7 @@ footer.footer-modern .modern-container {
     color: #fff !important;
     font-family: var(--dr-font-head);
     font-weight: 400;
-    text-transform: uppercase;
+    text-transform: none;
     font-size: 1rem;
     letter-spacing: .02em;
 }
