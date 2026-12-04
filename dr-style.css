@@ -544,7 +544,7 @@ footer.footer-modern .modern-container {
     background: var(--dr-navy);
     color: #fff;
     font-family: var(--dr-font-head);
-    text-transform: none;
+    text-transform: uppercase;      /* Design-Entscheidung 2026-12-04 */
     font-size: 1rem;
     letter-spacing: .02em;
 }
