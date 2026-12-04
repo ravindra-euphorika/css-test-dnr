@@ -118,6 +118,18 @@ footer.footer-modern .modern-container {
     line-height: 1.15;
 }
 
+/* Ausnahmen (2026-12-04): Diese vier Headlines bleiben GROSSBUCHSTABEN –
+   "Auf einen Blick", "Anmeldung", "Veranstaltungsort", "Ihr Veranstalter".
+   "Programm" (ebenfalls .section-title, aber in #section-agenda) und die
+   About-Headline bleiben normal; Barrierefreiheit (.guest-info-card) ist
+   bewusst ausgenommen. */
+#main-content .brand-box h3,
+#main-content #tickets-section .section-title,
+#main-content #section-location .card:not(.guest-info-card) > h2,
+#main-content #section-organizer .section-title {
+    text-transform: uppercase;
+}
+
 /* Section-Titel: Figma-Headline = 40px */
 #main-content .section-title {
     font-size: 2.5rem;         /* 40px */
