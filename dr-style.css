@@ -363,7 +363,7 @@ footer.footer-modern .modern-container {
    Primaer: EMO rendert je Tag eine Ueberschrift (h3) mit Datum
    ("Tag 1 - 07.08.2026") – diese wird als Tag gestylt.
    Fallback: fehlt die Ueberschrift (wie in dieser Test-Kopie), erzeugt ein
-   Counter "Tag N" (ohne Datum, da im Markup nicht vorhanden). */
+   Counter "TAG N" (ohne Datum, da im Markup nicht vorhanden). */
 #section-agenda .day-section {
     counter-increment: dr-day;
     margin-bottom: 1.25rem;
@@ -376,7 +376,7 @@ footer.footer-modern .modern-container {
     background: var(--dr-navy);   /* #0E4878 */
     color: #fff !important;
     font-family: var(--dr-font-head);
-    text-transform: none;
+    text-transform: uppercase;
     font-size: 1rem;
     letter-spacing: .04em;
     line-height: 1.2;
@@ -387,7 +387,7 @@ footer.footer-modern .modern-container {
     color: #fff !important;             /* span(number) mitfaerben */
 }
 #section-agenda .day-section:not(:has(> h3))::before {
-    content: "Tag " counter(dr-day);
+    content: "TAG " counter(dr-day);
 }
 
 /* Item: flache Zeile ohne Trennlinie. Zeit + optionales Speaker-Foto links,
