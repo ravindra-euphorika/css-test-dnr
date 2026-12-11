@@ -639,17 +639,16 @@ footer.footer-modern .modern-container {
 #section-organizer .organizer-body .info-label {
     display: none;                  /* "Standort:" / "Webseite:" etc. ausblenden */
 }
-#section-organizer .organizer-body .info-row span,
+
 #section-organizer .organizer-body a {
     color: #444 !important;
-    font-weight: 400;
+    font-weight: 400 !important;
     text-decoration: none;
 }
 
-#section-organizer .organizer-body a:last-of-type {
+#section-organizer .organizer-body .info-row:last-child a {
     text-transform: uppercase;
 }
-
 
 
 /* Fuehrende Zeilen ausblenden: Organisation (immer, = doppelt zum Header) und
