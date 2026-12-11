@@ -644,8 +644,10 @@ footer.footer-modern .modern-container {
     color: #444 !important;
     font-weight: 400;
     text-decoration: none;
-   text-transform: uppercase;
+}
 
+#section-organizer .organizer-body a:last-of-type {
+    text-transform: uppercase;
 }
 
 
