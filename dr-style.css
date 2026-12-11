@@ -766,6 +766,6 @@ text-transform: uppercase;
 }
 
 
-day-section h3 span {
+.day-section h3 span {
     display: none;
 }
