@@ -765,3 +765,7 @@ letter-spacing: 5px;
 text-transform: uppercase;
 }
 
+
+day-section h3 span {
+    display: none;
+}
