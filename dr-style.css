@@ -644,7 +644,10 @@ footer.footer-modern .modern-container {
     color: #444 !important;
     font-weight: 400;
     text-decoration: none;
+   text-transform: uppercase;
+
 }
+
 
 
 /* Fuehrende Zeilen ausblenden: Organisation (immer, = doppelt zum Header) und
